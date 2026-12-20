@@ -8,7 +8,6 @@ version = "0.1.0"
 description = "CLI-first blackboard swarm runtime for research synthesis."
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "MIT" }
 authors = [
   { name = "Codex" },
 ]
@@ -22,7 +21,8 @@ dependencies = [
   "redis>=5.0",
   "typer>=0.12",
 ]
-
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 [project.scripts]
 blitz = "blitz_swarm.cli:main"
 
